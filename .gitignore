@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IPYNB Checkpoints
+.ipynb_checkpoints/
+
+# Datasets and Large Files (GitHub has 100MB file limit)
+data/
+*.csv
+
+# Model Weights / Checkpoints
+saved_model/
+*.bin
+*.pt
+*.safetensors
+
+# OS files
+.DS_Store
+Thumbs.db
